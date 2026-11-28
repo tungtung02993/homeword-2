@@ -1,0 +1,124 @@
+/* Base styles from Homework One */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+header {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    background-color: #ffffff;
+    font-size: 1.1rem;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #003366;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+/* 2. Existing li styling commented out */
+/*
+li {
+    display: inline-block;
+    width: 30%;
+    margin-bottom: 8px;
+}
+*/
+
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #ffffff; /* was #003366, which was invisible on the dark blue header */
+}
+
+p {
+    line-height: 1.6;
+    color: #333333;
+}
+
+footer p {
+    color: #ffffff; /* readable on the dark blue footer */
+}
+
+/* 1. Skip to Main Content: hidden until it gets keyboard focus (Tab) */
+.skip-link {
+    position: absolute;
+    top: -60px;
+    left: 10px;
+    background-color: #f26f21;
+    color: #ffffff;
+    padding: 10px 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 0 0 6px 6px;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* 3. nav: inline-block, about 80% wide */
+nav {
+    display: inline-block;
+    width: 80%;
+    margin-left: 10%;
+    box-sizing: border-box;
+    background-color: #f26f21;
+    padding: 10px;
+}
+
+nav a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover,
+nav a:focus {
+    text-decoration: underline;
+}
+
+/* 4. Descendant selector: only the image inside nav */
+nav img {
+    width: 10%;
+    position: relative;
+    top: 20px;
+}
+
+/* 5 and 7. grid class: two columns of about 40% each */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-evenly;
+    align-items: center;
+    row-gap: 20px;
+}
+
+/* 6. Descendant selector: only images inside .grid */
+.grid img {
+    width: 100%;
+}
+
+/* 8. flex class */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}

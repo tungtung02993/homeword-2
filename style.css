@@ -1,0 +1,149 @@
+/* ---------- Base styles (kept from Homework One) ---------- */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+}
+
+header {
+    background-color: #003366;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    background-color: #ffffff;
+    font-size: 1.1rem;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: #003366;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    color: #003366;
+}
+
+p {
+    line-height: 1.6;
+    color: #333333;
+}
+
+/* ---------- NEW: Skip to Main Content ---------- */
+/* Hidden off-screen until it receives keyboard focus (press Tab) */
+.skip-link {
+    position: absolute;
+    top: -60px;
+    left: 10px;
+    background-color: #f26f21;
+    color: #ffffff;
+    padding: 10px 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 0 0 6px 6px;
+    z-index: 100;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* ---------- NEW: Navigation (display, list-style-type, flex) ---------- */
+nav {
+    background-color: #f26f21;
+    padding: 10px;
+}
+
+nav ul {
+    display: flex;                 /* lay the items out in a row */
+    justify-content: center;       /* centre them horizontally */
+    align-items: center;           /* align them vertically */
+    flex-wrap: wrap;               /* wrap onto a new line on narrow screens */
+    gap: 10px 30px;
+    list-style-type: none;         /* remove bullets */
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;                /* makes the whole padded area clickable */
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+nav a:hover,
+nav a:focus {
+    background-color: #003366;
+}
+
+/* ---------- NEW: Campus list (display, width, list-style-type, flex-wrap) ---------- */
+/* The old "li { display: inline-block; width: 30% }" rule was removed
+   and replaced with these more specific rules. */
+.campuses {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    list-style-type: square;       /* square bullets instead of discs */
+    padding-left: 20px;
+    margin: 0;
+}
+
+.campuses li {
+    width: 30%;                    /* three items per row */
+    margin-bottom: 8px;
+}
+
+/* ---------- NEW: Gallery (display: grid, grid-template-columns, align-items) ---------- */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);   /* three equal columns */
+    gap: 15px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.gallery h2 {
+    grid-column: 1 / -1;           /* heading spans all three columns */
+    margin-bottom: 0;
+}
+
+.gallery img {
+    display: block;
+    width: 100%;                   /* image fills its grid column */
+    height: auto;
+    border-radius: 6px;
+}
+
+/* ---------- Back link ---------- */
+.back {
+    display: inline-block;
+    margin-top: 25px;
+    color: #003366;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 600px) {
+    .campuses li {
+        width: 100%;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
